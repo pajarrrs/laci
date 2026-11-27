@@ -1,0 +1,5 @@
+kategori,nama,nomor_rekening,nomor_kartu,username,password,catatan
+Bank,BCA Tabungan,0123456789,4111 2222 3333 4444,userbca,123456,Cabang Sudirman
+Google,Gmail Utama,,,nama@gmail.com,SandiRahasia123!,Email utama untuk pekerjaan
+Akun,Instagram,,,@username,,Login pakai Google (password kosong)
+Catatan,Wi-Fi Rumah,,,,,"SSID: RumahLt2, Pass: kopi2026"
